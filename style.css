@@ -1,0 +1,322 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap');
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+.bg-container {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b396c;
+    padding: 16px 32px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand img {
+  height: 48px;
+  margin-right: 12px;
+}
+
+.navbar-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.navbar-title:hover{
+    color: #FFD600;
+    transition: color 0.2s;
+}
+
+.navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 16px;
+  font-weight: 600;
+  font-size: 18px;
+  border: none;
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+  color: #FFD600;
+}
+
+.footer {
+  background: #222B45;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px 0;
+  width: 100%;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  height: 80px;
+  margin-top: auto; /* Push to bottom */
+  position: relative; /* Not fixed or absolute */
+}
+
+.heading{
+  font-size: 2.5rem;
+  color: #000000;
+  text-align: center;
+  margin-top: 0;
+  padding-top: 0;
+  margin-bottom: 0;
+  letter-spacing: 2px;
+  text-shadow: 0 12px 15px rgba(251, 0, 255, 0.08);
+}
+
+.main-content {
+  flex: 1;
+  background: #F5F7FA url('./assets/back.png') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 0; /* Remove fixed height */
+  height: auto; /* Allow it to grow */
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 24px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.card-content {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #222;
+  font-weight: 600;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.card a {
+  display: inline-block;
+  background-color: #0077FF;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+  transition: background-color 0.2s;
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.card a:hover {
+  background-color: #FF4081;
+}
+
+.search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 24px auto;
+}
+
+.searchbar {
+  padding: 10px 18px;
+  border-radius: 24px 0 0 24px;
+  border: 1px solid #0077FF;
+  font-size: 1rem;
+  width: 380px;
+  outline: none;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-right: none;
+  margin-left: 23px;
+}
+
+.searchbar:focus {
+  border-color: #FF4081;
+}
+
+.search button {
+  padding: 10px 24px;
+  border-radius: 0 24px 24px 0;
+  border: 1px solid #0077FF;
+  border-left: none;
+  background: #0077FF;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-right: 32px;
+  margin-left: 1px;
+  height: 40.5px;
+}
+
+.search button:hover {
+  background: #FF4081;
+}
+
+
+.dropdown-container {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.category-dropdown, .country-dropdown {
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 2px solid #0077FF;
+  border-radius: 24px;
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%230077FF' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 20px;
+  padding-right: 40px;        
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  width: 200px;
+  margin: 0 10px;
+}
+
+.category-dropdown:hover, .country-dropdown:hover {
+  border-color: #FF4081;    
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.category-dropdown:focus, .country-dropdown:focus {
+  border-color: #FF4081;
+  box-shadow: 0 0 0 3px rgba(255, 64, 129, 0.2);
+}
+
+@-moz-document url-prefix() {
+  .category-dropdown, .country-dropdown {
+    text-indent: 0.01px;
+    text-overflow: '';
+    padding-right: 30px;
+  }
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  .category-dropdown, .country-dropdown {
+    background-position: right 10px top 50%;
+  }
+}
+
+@media (max-width: 992px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.load-more-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+  width: 100%;
+}
+
+.load-more-btn {
+  padding: 12px 24px;
+  background-color: #0077FF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.load-more-btn:hover {
+  background-color: #0066dd;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.load-more-btn:active {
+  transform: translateY(0);
+}
+
+.load-more-btn.hidden {
+  display: none;
+}
