@@ -1,5 +1,5 @@
 // API constants
-const API_KEY = '2e5c21e537be7b58f116ef16bbb41c00';
+const API_KEY = CONFIG.API_KEY;
 const BASE_URL_SEARCH = 'https://gnews.io/api/v4/search';
 const BASE_URL_HEADLINES = 'https://gnews.io/api/v4/top-headlines';
 
